@@ -1,0 +1,12 @@
+Clo-Sket_V0.0/Dress/1-3.tif     →   Clo-Sket_V0.1/Dress/10_3.tif
+
+Clo-Sket_V0.0/Harem/6-6.tif     →   Clo-Sket_V0.1/Harem/10-6.tif
+Clo-Sket_V0.0/Harem/6_6.tif     →   Clo-Sket_V0.1/Harem/6-6.tif
+Clo-Sket_V0.0/Harem/10-6.tif    →   Clo-Sket_V0.1/Harem/2-6.tif
+
+Clo-Sket_V0.0/Hoodie/8_6.tif    →   Clo-Sket_V0.1/Hoodie/8-5.tif
+
+Clo-Sket_V0.0/Jumpsuit/6-11.tif →   Clo-Sket_V0.1/Jumpsuit/2_4.tif
+
+Clo-Sket_V0.0/Sarong/1_78.tif    →   Clo-Sket_V0.1/Sarong/1_7.tif
+Clo-Sket_V0.0/Sarong/5+8.tif     →   Clo-Sket_V0.1/Sarong/5_8.tif
