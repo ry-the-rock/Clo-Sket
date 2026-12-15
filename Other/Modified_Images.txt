@@ -1,0 +1,832 @@
+OTHER
+    DRESS
+        Other_Dress_0_1.tif
+        Other_Dress_0_2.tif
+        Other_Dress_0_3.tif
+        Other_Dress_0_9.tif
+
+        Other_Dress_1_1.tif
+        Other_Dress_1_2.tif
+        Other_Dress_1_3.tif
+        Other_Dress_1_6.tif
+
+        Other_Dress_2_1.tif
+        Other_Dress_2_2.tif
+        Other_Dress_2_3.tif
+
+        Other_Dress_3_1.tif
+        Other_Dress_3_2.tif
+        Other_Dress_3_3.tif
+
+        Other_Dress_4_1.tif
+        Other_Dress_4.2.tif
+        Other_Dress_4_3.tif
+
+        Other_Dress_5_0.tif
+        Other_Dress_5_1.tif
+        Other_Dress_5_2.tif
+        Other_Dress_5_3.tif
+
+        Other_Dress_6_1.tif
+        Other_Dress_6_2.tif
+        Other_Dress_6_3.tif
+
+        Other_Dress_7_1.tif
+        Other_Dress_7_2.tif
+        Other_Dress_7_3.tif
+
+        Other_Dress_8_1.tif
+        Other_Dress_8_2.tif
+        Other_Dress_8_3.tif
+
+        Other_Dress_9_1.tif
+        Other_Dress_9_2.tif
+        Other_Dress_9_3.tif
+
+    JUMPSUIT
+        Other_Jumpsuit_0_1.tif
+        Other_Jumpsuit_0_2.tif
+        Other_Jumpsuit_0_3.tif
+
+        Other_Jumpsuit_1_1.tif
+        Other_Jumpsuit_1_2.tif
+        Other_Jumpsuit_1_3.tif
+        Other_Jumpsuit_1_5.tif
+
+        Other_Jumpsuit_2_1.tif
+        Other_Jumpsuit_2_2.tif
+        Other_Jumpsuit_2_3.tif
+
+        Other_Jumpsuit_3_2.tif
+        Other_Jumpsuit_3_3.tif
+        Other_Jumpsuit_3_4.tif
+
+        Other_Jumpsuit_4_1.tif
+        Other_Jumpsuit_4_2.tif
+        Other_Jumpsuit_4_3.tif
+
+        Other_Jumpsuit_5_1.tif
+        Other_Jumpsuit_5_2.tif
+        Other_Jumpsuit_5_3.tif
+
+        Other_Jumpsuit_6_1.tif
+        Other_Jumpsuit_6_2.tif
+        Other_Jumpsuit_6_3.tif
+        Other_Jumpsuit_6_9.tif
+        
+        Other_Jumpsuit_7_1.tif
+        Other_Jumpsuit_7_2.tif
+        Other_Jumpsuit_7_3.tif
+
+        Other_Jumpsuit_8_1.tif
+        Other_Jumpsuit_8_2.tif
+
+        Other_Jumpsuit_9_2.tif
+        Other_Jumpsuit_9_3.tif
+        Other_Jumpsuit_9_6.tif
+
+
+TOPS
+    BLOUSE
+        no edits needed
+
+    CARDIGAN
+        Tops_Cardigan_0_0.tif
+        Tops_Cardigan_1_1.tif
+        Tops_Cardigan_1_3.tif
+
+        Tops_Cardigan_1_1.tif
+        Tops_Cardigan_1_2.tif
+        Tops_Cardigan_1_3.tif
+        Tops_Cardigan_1_6.tif
+
+        Tops_Cardigan_2_1.tif
+        Tops_Cardigan_2_2.tif
+        Tops_Cardigan_2_3.tif
+
+        Tops_Cardigan_3_1.tif
+        Tops_Cardigan_3_2.tif
+        Tops_Cardigan_3_3.tif
+
+        Tops_Cardigan_4_1.tif
+        Tops_Cardigan_4_2.tif
+        Tops_Cardigan_4_3.tif
+
+        Tops_Cardigan_5_1.tif
+        Tops_Cardigan_5_2.tif
+
+        Tops_Cardigan_6_1.tif
+        Tops_Cardigan_6_2.tif
+        Tops_Cardigan_6_3.tif
+
+        Tops_Cardigan_7_1.tif
+        Tops_Cardigan_7_2.tif
+        Tops_Cardigan_7_3.tif
+
+        Tops_Cardigan_8_1.tif
+        Tops_Cardigan_8_2.tif
+        Tops_Cardigan_8_3.tif
+
+        Tops_Cardigan_9_1.tif
+        Tops_Cardigan_9_2.tif
+
+    COLLARED
+        Tops_Collared_0_0.tif
+        Tops_Collared_0_1.tif
+        Tops_Collared_0_2.tif
+        Tops_Collared_0_3.tif
+        Tops_Collared_0_9.tif
+
+        Tops_Collared_1_1.tif
+        Tops_Collared_1_2.tif
+        Tops_Collared_1_3.tif
+        Tops_Collared_1_5.tif
+        Tops_Collared_1_6.tif
+
+        Tops_Collared_2_1.tif
+        Tops_Collared_2_2.tif
+        Tops_Collared_2_3.tif
+
+        Tops_Collared_3_1.tif
+        Tops_Collared_3_2.tif
+        Tops_Collared_3_3.tif
+
+        Tops_Collared_4_1.tif
+        Tops_Collared_4_3.tif
+
+        Tops_Collared_5_1.tif
+        Tops_Collared_5_2.tif
+        Tops_Collared_5_3.tif
+
+        Tops_Collared_6_1.tif
+        Tops_Collared_6_2.tif
+        Tops_Collared_6_3.tif
+
+        Tops_Collared_7_0.tif
+        Tops_Collared_7_1.tif
+        Tops_Collared_7_2.tif
+        Tops_Collared_7_3.tif
+
+        Tops_Collared_8_1.tif
+        Tops_Collared_8_3.tif
+
+        Tops_Collared_9_1.tif
+        Tops_Collared_9_3.tif
+
+    HOODIE
+        Tops_Hoodie_0_1.tif
+        Tops_Hoodie_0_2.tif
+        Tops_Hoodie_0_3.tif
+
+        Tops_Hoodie_1_1.tif
+        Tops_Hoodie_1_2.tif
+        Tops_Hoodie_1_3.tif
+
+        Tops_Hoodie_2_1.tif
+        Tops_Hoodie_2_2.tif
+        Tops_Hoodie_2_3.tif
+
+        Tops_Hoodie_3_1.tif
+        Tops_Hoodie_3_2.tif
+        Tops_Hoodie_3_3.tif
+        Tops_Hoodie_3_6.tif
+
+        Tops_Hoodie_4_1.tif
+        Tops_Hoodie_4_2.tif
+        Tops_Hoodie_4_3.tif
+        Tops_Hoodie_4_9.tif
+
+        Tops_Hoodie_5_1.tif
+        Tops_Hoodie_5_2.tif
+        Tops_Hoodie_5_3.tif
+
+        Tops_Hoodie_6_1.tif
+        Tops_Hoodie_6_2.tif
+
+        Tops_Hoodie_7_1.tif
+        Tops_Hoodie_7_2.tif
+        Tops_Hoodie_7_3.tif
+
+        Tops_Hoodie_8_1.tif
+        Tops_Hoodie_8_2.tif
+        Tops_Hoodie_8_3.tif
+
+        Tops_Hoodie_9_1.tif
+        Tops_Hoodie_9_2.tif
+        Tops_Hoodie_9_3.tif
+
+    JACKET
+        Tops_Jacket_0_1.tif
+        Tops_Jacket_0_2.tif
+        Tops_Jacket_0_3.tif
+        
+        Tops_Jacket_1_1.tif
+        Tops_Jacket_1_2.tif
+        Tops_Jacket_1_3.tif
+        Tops_Jacket_1_6.tif
+
+        Tops_Jacket_2_0.tif
+        Tops_Jacket_2_1.tif
+        Tops_Jacket_2_2.tif
+        Tops_Jacket_2_3.tif
+
+        Tops_Jacket_3_1.tif
+        Tops_Jacket_3_2.tif
+        Tops_Jacket_3_3.tif
+
+        Tops_Jacket_4_1.tif
+        Tops_Jacket_4_2.tif
+        Tops_Jacket_4_3.tif
+
+        Tops_Jacket_5_1.tif
+        Tops_Jacket_5_2.tif
+        Tops_Jacket_5_3.tif
+
+        Tops_Jacket_6_1.tif
+        Tops_Jacket_6_2.tif
+        Tops_Jacket_6_3.tif
+
+        Tops_Jacket_7_1.tif
+        Tops_Jacket_7_2.tif
+        Tops_Jacket_7_3.tif
+
+        Tops_Jacket_8_1.tif
+        Tops_Jacket_8_2.tif
+        Tops_Jacket_8_3.tif
+
+        Tops_Jacket_9_1.tif
+        Tops_Jacket_9_2.tif
+        Tops_Jacket_9_3.tif
+        
+    SUIT
+        Tops_Suit_0_1.tif
+        Tops_Suit_0_2.tif
+        Tops_Suit_0_3.tif
+
+        Tops_Suit_1_1.tif
+        Tops_Suit_1_2.tif
+        Tops_Suit_1_3.tif
+        Tops_Suit_1_5.tif
+        Tops_Suit_1_6.tif
+
+        Tops_Suit_2_1.tif
+        Tops_Suit_2_2.tif
+        Tops_Suit_2_3.tif
+
+        Tops_Suit_3_0.tif
+        Tops_Suit_3_1.tif
+        Tops_Suit_3_2.tif
+        Tops_Suit_3_3.tif
+
+        Tops_Suit_4_1.tif
+        Tops_Suit_4_2.tif
+        Tops_Suit_4_3.tif
+
+        Tops_Suit_5_1.tif
+        Tops_Suit_5_2.tif
+        Tops_Suit_5_3.tif
+
+        Tops_Suit_6_1.tif
+        Tops_Suit_6_2.tif
+        Tops_Suit_6_3.tif
+
+        Tops_Suit_7_1.tif
+        Tops_Suit_7_2.tif
+        Tops_Suit_7_3.tif
+        Tops_Suit_7_9.tif
+
+        Tops_Suit_8_1.tif
+        Tops_Suit_8_2.tif
+        Tops_Suit_8_3.tif
+        Tops_Suit_8_6.tif
+
+        Tops_Suit_9_1.tif
+        Tops_Suit_9_2.tif
+        Tops_Suit_9_3.tif
+
+    T-SHIRT
+        Tops_T-shirt_0_1.tif
+        Tops_T-shirt_0_2.tif
+        Tops_T-shirt_0_3.tif
+
+        Tops_T-shirt_1_1.tif
+        Tops_T-shirt_1_2.tif
+        Tops_T-shirt_1_3.tif
+        Tops_T-shirt_1_5.tif
+        Tops_T-shirt_1_6.tif
+
+        Tops_T-shirt_2_1.tif
+        Tops_T-shirt_2_2.tif
+        Tops_T-shirt_2_3.tif
+
+        Tops_T-shirt_3_1.tif
+        Tops_T-shirt_3_2.tif
+        Tops_T-shirt_3_3.tif
+
+        Tops_T-shirt_4_1.tif
+        Tops_T-shirt_4_2.tif
+        Tops_T-shirt_4_3.tif
+
+        Tops_T-shirt_5_1.tif
+        Tops_T-shirt_5_2.tif
+        Tops_T-shirt_5_3.tif
+
+        Tops_T-shirt_6_1.tif
+        Tops_T-shirt_6_2.tif
+        Tops_T-shirt_6_3.tif
+
+        Tops_T-shirt_7_1.tif
+        Tops_T-shirt_7_2.tif
+        Tops_T-shirt_7_3.tif
+        Tops_T-shirt_7_9.tif
+
+        Tops_T-shirt_8_1.tif
+        Tops_T-shirt_8_2.tif
+        Tops_T-shirt_8_3.tif
+
+        Tops_T-shirt_9_1.tif
+        Tops_T-shirt_9_2.tif
+        Tops_T-shirt_9_3.tif
+
+    TUNIC
+        Tops_Tunic_0_1.tif
+        Tops_Tunic_0_2.tif
+        Tops_Tunic_0_3.tif
+        Tops_Tunic_0_9.tif
+
+        Tops_Tunic_1_1.tif
+        Tops_Tunic_1_2.tif
+        Tops_Tunic_1_3.tif
+        Tops_Tunic_1_6.tif
+
+        Tops_Tunic_2_1.tif
+        Tops_Tunic_2_2.tif
+        Tops_Tunic_2_3.tif
+
+        Tops_Tunic_3_1.tif
+        Tops_Tunic_3_2.tif
+        Tops_Tunic_3_3.tif
+
+        Tops_Tunic_4_1.tif
+        Tops_Tunic_4_2.tif
+        Tops_Tunic_4_3.tif
+
+        Tops_Tunic_5_1.tif
+        Tops_Tunic_5_2.tif
+        Tops_Tunic_5_3.tif
+
+        Tops_Tunic_6_1.tif
+        Tops_Tunic_6_2.tif
+        Tops_Tunic_6_3.tif
+
+        Tops_Tunic_7_1.tif
+        Tops_Tunic_7_2.tif
+        Tops_Tunic_7_3.tif
+
+        Tops_Tunic_8_1.tif
+        Tops_Tunic_8_2.tif
+        Tops_Tunic_8_3.tif
+
+        Tops_Tunic_9_1.tif
+        Tops_Tunic_9_2.tif
+        Tops_Tunic_9_3.tif
+
+    VEST
+        Tops_Vest_0_1.tif
+        Tops_Vest_0_2.tif
+        Tops_Vest_0_3.tif
+
+        Tops_Vest_1_1.tif
+        Tops_Vest_1_2.tif
+        Tops_Vest_1_6.tif
+    
+        Tops_Vest_2_1.tif
+        Tops_Vest_2_2.tif
+        Tops_Vest_2_3.tif
+
+        Tops_Vest_3_1.tif
+        Tops_Vest_3_2.tif
+        Tops_Vest_3_3.tif
+
+        Tops_Vest_4_1.tif
+        Tops_Vest_4_2.tif
+        Tops_Vest_4_3.tif
+
+        Tops_Vest_5_1.tif
+        Tops_Vest_5_2.tif
+        Tops_Vest_5_3.tif
+
+        Tops_Vest_6_1.tif
+        Tops_Vest_6_2.tif
+        Tops_Vest_6_3.tif
+
+        Tops_Vest_7_1.tif
+        Tops_Vest_7_2.tif
+        Tops_Vest_7_3.tif
+        Tops_Vest_7_9.tif
+
+        Tops_Vest_8_1.tif
+        Tops_Vest_8_2.tif
+        Tops_Vest_8_3.tif
+
+        Tops_Vest_9_1.tif
+        Tops_Vest_9_2.tif
+        Tops_Vest_9_3.tif
+
+
+BOTTOMS
+    A-LINE
+        no edits needed
+
+    BERMUDA
+        no edits needed
+  
+    CIRCLE
+        Bottoms_Circle_0_1.tif
+        Bottoms_Circle_0_2.tif
+        Bottoms_Circle_0_3.tif
+
+        Bottoms_Circle_1_1.tif
+        Bottoms_Circle_1_2.tif
+        Bottoms_Circle_1_3.tif
+        Bottoms_Circle_1_6.tif
+
+        Bottoms_Circle_2_1.tif
+        Bottoms_Circle_2_2.tif
+        Bottoms_Circle_2_3.tif
+
+        Bottoms_Circle_3_1.tif
+        Bottoms_Circle_3_2.tif
+        Bottoms_Circle_3_9.tif
+
+        Bottoms_Circle_4_1.tif
+        Bottoms_Circle_4_2.tif
+        Bottoms_Circle_4_3.tif
+
+        Bottoms_Circle_5_1.tif
+        Bottoms_Circle_5_2.tif
+        Bottoms_Circle_5_3.tif
+
+        Bottoms_Circle_6_3.tif
+        Bottoms_Circle_6_7.tif
+        Bottoms_Circle_6_8.tif
+
+        Bottoms_Circle_7_1.tif
+        Bottoms_Circle_7_2.tif
+        Bottoms_Circle_7_4.tif
+
+        Bottoms_Circle_8_0.tif
+        Bottoms_Circle_8_1.tif
+        Bottoms_Circle_8_2.tif
+        Bottoms_Circle_8_3.tif
+
+        Bottoms_Circle_9_1.tif
+        Bottoms_Circle_9_2.tif
+        Bottoms_Circle_9_3.tif
+
+    FLARE
+        Bottoms_Flare_0_1.tif
+        Bottoms_Flare_0_2.tif
+        Bottoms_Flare_0_3.tif
+
+        Bottoms_Flare_1_1.tif
+        Bottoms_Flare_1_2.tif
+        Bottoms_Flare_1_3.tif
+        Bottoms_Flare_1_6.tif
+
+        Bottoms_Flare_2_1.tif
+        Bottoms_Flare_2_2.tif
+        Bottoms_Flare_2_3.tif
+
+        Bottoms_Flare_3_1.tif
+        Bottoms_Flare_3_2.tif
+        Bottoms_Flare_3_3.tif
+        Bottoms_Flare_3_9.tif
+
+        Bottoms_Flare_4_1.tif
+        Bottoms_Flare_4_2.tif
+        Bottoms_Flare_4_3.tif
+
+        Bottoms_Flare_5_1.tif
+        Bottoms_Flare_5_2.tif
+        Bottoms_Flare_5_3.tif
+        
+        Bottoms_Flare_6_1.tif
+        Bottoms_Flare_6_2.tif
+        Bottoms_Flare_6_3.tif
+
+        Bottoms_Flare_7_0.tif
+        Bottoms_Flare_7_1.tif
+        Bottoms_Flare_7_2.tif
+        Bottoms_Flare_7_3.tif
+
+        Bottoms_Flare_8_1.tif
+        Bottoms_Flare_8_2.tif
+        Bottoms_Flare_8_3.tif
+
+        Bottoms_Flare_9_1.tif
+        Bottoms_Flare_9_2.tif
+        Bottoms_Flare_9_3.tif
+
+    HAREM
+        Bottoms_Harem_0_1.tif
+        Bottoms_Harem_0_2.tif
+        Bottoms_Harem_0_3.tif
+
+        Bottoms_Harem_2_2.tif
+
+        Bottoms_Harem_3_1.tif
+        Bottoms_Harem_3_2.tif
+        Bottoms_Harem_3_3.tif
+
+        Bottoms_Harem_4_1.tif
+        Bottoms_Harem_4_2.tif
+        Bottoms_Harem_4_3.tif
+
+        Bottoms_Harem_5_1.tif
+        Bottoms_Harem_5_2.tif
+        Bottoms_Harem_5_3.tif
+
+        Bottoms_Harem_6_0.tif
+        Bottoms_Harem_6_1.tif
+        Bottoms_Harem_6_2.tif
+        Bottoms_Harem_6_3.tif
+
+        Bottoms_Harem_7_1.tif
+        Bottoms_Harem_7_2.tif
+        Bottoms_Harem_7_3.tif
+
+        Bottoms_Harem_8_1.tif
+        Bottoms_Harem_8_2.tif
+
+        Bottoms_Harem_9_1.tif
+        Bottoms_Harem_9_2.tif
+        Bottoms_Harem_9_3.tif
+
+    MERMAID
+        Bottoms_Mermaid_0_1.tif
+        Bottoms_Mermaid_0_2.tif
+        Bottoms_Mermaid_0_3.tif
+
+        Bottoms_Mermaid_1_1.tif
+        Bottoms_Mermaid_1_2.tif
+        Bottoms_Mermaid_1_3.tif
+        Bottoms_Mermaid_1_5.tif
+        Bottoms_Mermaid_1_6.tif
+
+        Bottoms_Mermaid_2_1.tif
+        Bottoms_Mermaid_2_2.tif
+        Bottoms_Mermaid_2_3.tif
+
+        Bottoms_Mermaid_3_1.tif
+        Bottoms_Mermaid_3_2.tif
+        Bottoms_Mermaid_3_3.tif
+
+        Bottoms_Mermaid_4_1.tif
+        Bottoms_Mermaid_4_2.tif
+        Bottoms_Mermaid_4_3.tif
+        Bottoms_Mermaid_4_9.tif
+
+        Bottoms_Mermaid_5_1.tif
+        Bottoms_Mermaid_5_2.tif
+        Bottoms_Mermaid_5_3.tif
+
+        Bottoms_Mermaid_6_1.tif
+        Bottoms_Mermaid_6_2.tif
+        Bottoms_Mermaid_6_3.tif
+
+        Bottoms_Mermaid_7_1.tif
+        Bottoms_Mermaid_7_2.tif
+        Bottoms_Mermaid_7_3.tif
+
+        Bottoms_Mermaid_8_1.tif
+        Bottoms_Mermaid_8_2.tif
+        Bottoms_Mermaid_8_3.tif
+
+        Bottoms_Mermaid_9_1.tif
+        Bottoms_Mermaid_9_2.tif
+        Bottoms_Mermaid_9_3.tif
+
+    MINI
+        Bottoms_Mini_0_1.tif
+        Bottoms_Mini_0_2.tif
+        Bottoms_Mini_0_3.tif
+
+        Bottoms_Mini_1_1.tif
+        Bottoms_Mini_1_2.tif
+        Bottoms_Mini_1_3.tif
+        Bottoms_Mini_1_4.tif
+        Bottoms_Mini_1_6.tif
+
+        Bottoms_Mini_2_1.tif
+        Bottoms_Mini_2_2.tif
+        Bottoms_Mini_2_3.tif
+
+        Bottoms_Mini_3_1.tif
+        Bottoms_Mini_3_2.tif
+        Bottoms_Mini_3_3.tif
+
+        Bottoms_Mini_4_1.tif
+        Bottoms_Mini_4_2.tif
+        Bottoms_Mini_4_3.tif
+
+        Bottoms_Mini_5_1.tif
+        Bottoms_Mini_5_2.tif
+        Bottoms_Mini_5_3.tif
+
+        Bottoms_Mini_6_1.tif
+        Bottoms_Mini_6_2.tif
+        Bottoms_Mini_6_3.tif
+        Bottoms_Mini_6_9.tif
+
+        Bottoms_Mini_7_1.tif
+        Bottoms_Mini_7_2.tif
+        Bottoms_Mini_7_3.tif
+
+        Bottoms_Mini_8_0.tif
+        Bottoms_Mini_8_1.tif
+        Bottoms_Mini_8_2.tif
+        Bottoms_Mini_8_3.tif
+
+        Bottoms_Mini_9_1.tif
+        Bottoms_Mini_9_2.tif
+        Bottoms_Mini_9_3.tif
+
+    PENCIL
+        Bottoms_Pencil_0_3.tif
+        Bottoms_Pencil_0_6.tif
+        Bottoms_Pencil_0_8.tif
+
+        Bottoms_Pencil_1_4.tif
+        Bottoms_Pencil_1_8.tif
+        Bottoms_Pencil_1_9.tif
+
+        Bottoms_Pencil_2_0.tif
+        Bottoms_Pencil_2_4.tif
+        Bottoms_Pencil_2_7.tif
+
+        Bottoms_Pencil_3_1.tif
+        Bottoms_Pencil_3_4.tif
+        Bottoms_Pencil_3_5.tif
+        Bottoms_Pencil_3_9.tif
+
+        Bottoms_Pencil_4_4.tif
+        Bottoms_Pencil_4_8.tif
+        Bottoms_Pencil_4_9.tif
+
+        Bottoms_Pencil_5_3.tif
+        Bottoms_Pencil_5_7.tif
+        Bottoms_Pencil_5_8.tif
+
+        Bottoms_Pencil_6_0.tif
+        Bottoms_Pencil_6_3.tif
+        Bottoms_Pencil_6_9.tif
+
+        Bottoms_Pencil_7_5.tif
+        Bottoms_Pencil_7_7.tif
+        Bottoms_Pencil_7_8.tif
+
+        Bottoms_Pencil_8_3.tif
+        Bottoms_Pencil_8_5.tif
+        Bottoms_Pencil_8_6.tif
+
+        Bottoms_Pencil_9_0.tif
+        Bottoms_Pencil_9_1.tif
+        Bottoms_Pencil_9_3.tif
+        Bottoms_Pencil_9_6.tif
+        Bottoms_Pencil_9_7.tif
+        Bottoms_Pencil_9_8.tif
+
+    SARONG
+        Bottoms_Sarong_0_1.tif
+        Bottoms_Sarong_0_2.tif
+        Bottoms_Sarong_0_3.tif
+
+        Bottoms_Sarong_1_1.tif
+        Bottoms_Sarong_1_2.tif
+        Bottoms_Sarong_1_3.tif
+        Bottoms_Sarong_1_6.tif
+
+        Bottoms_Sarong_2_1.tif
+        Bottoms_Sarong_2_2.tif
+        Bottoms_Sarong_2_3.tif
+        Bottoms_Sarong_2_9.tif
+
+        Bottoms_Sarong_3_1.tif
+        Bottoms_Sarong_3_2.tif
+        Bottoms_Sarong_3_3.tif
+
+        Bottoms_Sarong_4_1.tif
+        Bottoms_Sarong_4_2.tif
+        Bottoms_Sarong_4_3.tif
+
+        Bottoms_Sarong_5_1.tif
+        Bottoms_Sarong_5_2.tif
+        Bottoms_Sarong_5_3.tif
+
+        Bottoms_Sarong_6_1.tif
+        Bottoms_Sarong_6_2.tif
+        Bottoms_Sarong_6_3.tif
+
+        Bottoms_Sarong_7_1.tif
+        Bottoms_Sarong_7_2.tif
+        Bottoms_Sarong_7_3.tif
+
+        Bottoms_Sarong_8_1.tif
+        Bottoms_Sarong_8_2.tif
+        Bottoms_Sarong_8_3.tif
+
+        Bottoms_Sarong_9_1.tif
+        Bottoms_Sarong_9_2.tif
+        Bottoms_Sarong_9_3.tif
+
+    SKINNY
+        Bottoms_Skinny_0_1.tif
+        Bottoms_Skinny_0_2.tif
+        Bottoms_Skinny_0_3.tif
+
+        Bottoms_Skinny_1_2.tif
+        Bottoms_Skinny_1_3.tif
+        Bottoms_Skinny_1_6.tif
+        Bottoms_Skinny_1_9.tif
+
+        Bottoms_Skinny_2_0.tif
+        Bottoms_Skinny_2_2.tif
+        Bottoms_Skinny_2_3.tif
+        Bottoms_Skinny_2_7.tif
+
+        Bottoms_Skinny_3_1.tif
+        Bottoms_Skinny_3_2.tif
+        Bottoms_Skinny_3_6.tif
+        Bottoms_Skinny_3_7.tif
+
+        Bottoms_Skinny_4_1.tif
+        Bottoms_Skinny_4_2.tif
+        Bottoms_Skinny_4_3.tif
+
+        Bottoms_Skinny_5_1.tif
+        Bottoms_Skinny_5_3.tif
+        Bottoms_Skinny_5_6.tif
+        Bottoms_Skinny_5_7.tif
+
+        Bottoms_Skinny_6_4.tif
+        Bottoms_Skinny_6_7.tif
+
+        Bottoms_Skinny_7_1.tif
+        Bottoms_Skinny_7_2.tif
+        Bottoms_Skinny_7_3.tif
+
+        Bottoms_Skinny_8_2.tif
+        Bottoms_Skinny_8_3.tif
+
+        Bottoms_Skinny_9_2.tif
+        Bottoms_Skinny_9_3.tif
+        Bottoms_Skinny_9_4.tif
+
+    STRAIGHT
+        Bottoms_Straight_0_1.tif
+        Bottoms_Straight_0_2.tif
+        Bottoms_Straight_0_3.tif
+
+        Bottoms_Straight_1_1.tif
+        Bottoms_Straight_1_2.tif
+        Bottoms_Straight_1_3.tif
+        Bottoms_Straight_1_6.tif
+
+        Bottoms_Straight_2_1.tif
+        Bottoms_Straight_2_2.tif
+        Bottoms_Straight_2_3.tif
+
+        Bottoms_Straight_3_1.tif
+        Bottoms_Straight_3_2.tif
+        Bottoms_Straight_3_3.tif
+
+        Bottoms_Straight_4_1.tif
+        Bottoms_Straight_4_2.tif
+        Bottoms_Straight_4_3.tif
+
+        Bottoms_Straight_5_1.tif
+        Bottoms_Straight_5_2.tif
+        Bottoms_Straight_5_3.tif
+
+        Bottoms_Straight_6_1.tif
+        Bottoms_Straight_6_2.tif
+        Bottoms_Straight_6_3.tif
+        Bottoms_Straight_6_9.tif
+
+        Bottoms_Straight_7_1.tif
+        Bottoms_Straight_7_2.tif
+        Bottoms_Straight_7_3.tif
+        Bottoms_Straight_7_7.tif
+
+        Bottoms_Straight_8_0.tif
+        Bottoms_Straight_8_1.tif
+        Bottoms_Straight_8_2.tif
+        Bottoms_Straight_8_3.tif
+
+        Bottoms_Straight_9_1.tif
+        Bottoms_Straight_9_2.tif
+        Bottoms_Straight_9_3.tif
+
+    WIDE-LEG
+        no edits needed
