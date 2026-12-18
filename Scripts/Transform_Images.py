@@ -1,6 +1,19 @@
 import sys
 import os
 from PIL import Image
+import subprocess
+
+def trim(img_path):
+    # Apply blur
+    command1 = "magick " + img_path + " -blur 1x15 " + img_path
+    # Apply fuzz
+    command2 = "magick " + img_path + " -fuzz 15% " + img_path
+    # Trim to content
+    command3 = "magick " + img_path + " -trim +repage " + img_path
+    subprocess.run(command1)
+    subprocess.run(command2)
+    subprocess.run(command3)
+
 
 def resize(img):
     # Resize image to have a width of 224 pixels and a proportional height
@@ -31,40 +44,122 @@ def otsu_threshold(grey):
     return best_t
 
 if __name__ == '__main__':
-    # Path to source directory containing original images
-    prev_version_dir = sys.argv[1]
+    # Path to image directory 
+    img_dir = sys.argv[1]
 
-    # Path to destination directory for containing thresholded and/or cropped images
-    new_version_dir = sys.argv[2]
-
-    for root, dirs, files in os.walk(prev_version_dir):
+    # Iterate through files
+    for root, dirs, files in os.walk(img_dir):
         for img_name in files:
+
+            # Save image path
+            img_path = os.path.join(root, img_name)
+
+            #~~RESIZE
             # Open image
-            img = Image.open(os.path.join(root, img_name))
+            img = Image.open(img_path)
+            # Resize
+            img = resize(img)
+            # Save resized image
+            img.save(img_path)
+            # Close image
+            img.close()
+            #~~RESIZE END
 
 
-            # THRESHOLDING
+            #~~TRIM BEFORE THRESHOLDING
+            # Get current image size
+            img = Image.open(img_path)
+            prev_width, prev_height = img.size
+            img.close()
+            # Trim image
+            trim(img_path)
+            # Get new image size
+            img = Image.open(img_path)
+            new_width, new_height = img.size
+            img.close()
+            # Keep trimming image until previous size equals new size
+            while(prev_width != new_width or prev_height != new_height):
+
+                # Update previous size variables
+                prev_width = new_width
+                prev_height = new_height
+
+                # Trim images
+                trim(img_path)
+
+                # Update new size variables
+                img = Image.open(img_path)
+                new_width, new_height = img.size
+                img.close()
+            #~~TRIM BEFORE THRESHOLDING END 
+
+
+            #~~THRESHOLDING
+            # Open image
+            img = Image.open(img_path)
             # Convert image to grayscale
             grey = img.convert('L')
-
             # Get threshold value
             t = otsu_threshold(grey)
-
             # Apply threshold value
             img = grey.point(lambda v: 255 if v > t else 0, mode="1")
-            
+            # Save thresholded image
+            img.save(img_path)
+            # Close image
+            img.close()
+            #~~THRESHOLDING END
 
-            # RESCALE
-            img = resize(img)
+            #~~TRIM AND THRESHOLDING
+            # Get current image size
+            img = Image.open(img_path)
+            prev_width, prev_height = img.size
+            img.close()
+            # Trim image
+            trim(img_path)
+            # Get new image size
+            img = Image.open(img_path)
+            new_width, new_height = img.size
+            img.close()
+            # Keep thresholding and trimming image until previous size equals new size
+            while(prev_width != new_width or prev_height != new_height):
+                
+                # Update previous size variables
+                prev_width = new_width
+                prev_height = new_height
+
+                # Open image
+                img = Image.open(img_path)
+                # Convert image to grayscale
+                grey = img.convert('L')
+                # Get threshold value
+                t = otsu_threshold(grey)
+                # Apply threshold value
+                img = grey.point(lambda v: 255 if v > t else 0, mode="1")
+                # Save thresholded image
+                img.save(img_path)
+                # Close image
+                img.close()
+
+                # Trim images
+                trim(img_path)
+
+                # Update new size variables
+                img = Image.open(img_path)
+                new_width, new_height = img.size
+                img.close()   
+            #~~TRIM AND THRESHOLDING END
 
 
-            # Create new image path             
-            split_img_name = img_name.split('_')
-            group = split_img_name[0]
-            clothing_type = split_img_name[1]
-            new_img_path = os.path.join(new_version_dir, group, clothing_type, img_name)
-
-            # Save new image
-            img.save(new_img_path)
-
+            #~~THRESHOLDING FINAL
+            # Open image
+            img = Image.open(img_path)
+            # Convert image to grayscale
+            grey = img.convert('L')
+            # Get threshold value
+            t = otsu_threshold(grey)
+            # Apply threshold value
+            img = grey.point(lambda v: 255 if v > t else 0, mode="1")
+            # Save thresholded image
+            img.save(img_path)
+            #~~THRESHOLDING FINAL END
 
